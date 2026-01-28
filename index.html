@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>烬默渊moyuan | Future Tech Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="text-gray-300 antialiased selection:bg-cyan-500 selection:text-white">
+
+    <!-- Dynamic Background -->
+    <div class="bg-animation"></div>
+
+    <div class="flex flex-col md:flex-row min-h-screen relative z-10">
+        
+        <!-- Sidebar (Left 25%) -->
+        <aside class="w-full md:w-1/4 h-auto md:h-screen fixed top-0 left-0 glass-panel flex flex-col justify-center items-center p-8 z-50 border-r border-white/5">
+            <div class="relative group mb-8">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 to-purple-600 rounded-full blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
+                <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=Moyuan&backgroundColor=b6e3f4" alt="Avatar" class="relative w-32 h-32 md:w-40 md:h-40 rounded-full border-2 border-white/20 shadow-2xl object-cover transform transition group-hover:scale-105">
+            </div>
+
+            <h1 class="text-3xl md:text-4xl font-bold text-white mb-2 glitch-text cursor-default">烬默渊<span class="text-neon-blue text-lg block md:inline md:ml-2">moyuan</span></h1>
+            <p class="text-neon-purple font-semibold tracking-widest text-sm mb-6">FULL STACK & AI EXPLORER</p>
+
+            <div class="text-center text-sm text-gray-400 mb-8 leading-relaxed max-w-xs">
+                <p>探索代码与人工智能的边界。</p>
+                <p>致力于构建具有未来感的数字体验。</p>
+            </div>
+
+            <div class="flex space-x-6 mb-12">
+                <a href="#" class="text-gray-400 hover:text-neon-blue transition transform hover:scale-125"><i class="fab fa-github fa-lg"></i></a>
+                <a href="#" class="text-gray-400 hover:text-neon-blue transition transform hover:scale-125"><i class="fab fa-twitter fa-lg"></i></a>
+                <a href="#" class="text-gray-400 hover:text-neon-blue transition transform hover:scale-125"><i class="fab fa-linkedin fa-lg"></i></a>
+                <a href="mailto:contact@example.com" class="text-gray-400 hover:text-neon-blue transition transform hover:scale-125"><i class="fas fa-envelope fa-lg"></i></a>
+            </div>
+
+            <div class="hidden md:block absolute bottom-8 text-xs text-gray-600">
+                &copy; 2024 MOYUAN. DESIGNED FOR FUTURE.
+            </div>
+        </aside>
+
+        <!-- Main Content (Right 75%) -->
+        <main class="w-full md:w-3/4 md:ml-[25%] p-6 md:p-12 lg:p-16 flex flex-col gap-16">
+            
+            <!-- AI Tools Section -->
+            <section id="ai-tools">
+                <div class="flex items-center mb-8">
+                    <div class="w-1 h-8 bg-neon-blue mr-4 shadow-[0_0_10px_#00f3ff]"></div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-white">AI Command Center <span class="text-sm text-gray-500 font-normal ml-2">// 工具库</span></h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Tool Card 1 -->
+                    <div class="glass p-6 rounded-xl tech-card border border-white/5 hover:border-cyan-400/50 group cursor-pointer relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-3 opacity-50 group-hover:opacity-100 transition"><i class="fas fa-external-link-alt text-neon-blue"></i></div>
+                        <div class="w-12 h-12 rounded-lg bg-gray-800 flex items-center justify-center mb-4 text-cyan-400 group-hover:text-white transition">
+                            <i class="fas fa-robot fa-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-neon-blue transition">ChatGPT Plus</h3>
+                        <p class="text-sm text-gray-400 mb-4">最强通用大语言模型，用于代码生成与创意写作。</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs px-2 py-1 rounded bg-cyan-900/30 text-cyan-300 border border-cyan-500/20">LLM</span>
+                            <span class="text-xs px-2 py-1 rounded bg-purple-900/30 text-purple-300 border border-purple-500/20">Productivity</span>
+                        </div>
+                    </div>
+
+                    <!-- Tool Card 2 -->
+                    <div class="glass p-6 rounded-xl tech-card border border-white/5 hover:border-purple-400/50 group cursor-pointer relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-3 opacity-50 group-hover:opacity-100 transition"><i class="fas fa-external-link-alt text-neon-purple"></i></div>
+                        <div class="w-12 h-12 rounded-lg bg-gray-800 flex items-center justify-center mb-4 text-purple-400 group-hover:text-white transition">
+                            <i class="fas fa-paint-brush fa-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-neon-purple transition">Midjourney</h3>
+                        <p class="text-sm text-gray-400 mb-4">AI 图像生成神器，探索视觉艺术的无限可能。</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs px-2 py-1 rounded bg-purple-900/30 text-purple-300 border border-purple-500/20">Image Gen</span>
+                            <span class="text-xs px-2 py-1 rounded bg-pink-900/30 text-pink-300 border border-pink-500/20">Art</span>
+                        </div>
+                    </div>
+
+                    <!-- Tool Card 3 -->
+                    <div class="glass p-6 rounded-xl tech-card border border-white/5 hover:border-green-400/50 group cursor-pointer relative overflow-hidden">
+                        <div class="absolute top-0 right-0 p-3 opacity-50 group-hover:opacity-100 transition"><i class="fas fa-external-link-alt text-green-400"></i></div>
+                        <div class="w-12 h-12 rounded-lg bg-gray-800 flex items-center justify-center mb-4 text-green-400 group-hover:text-white transition">
+                            <i class="fas fa-code fa-lg"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2 group-hover:text-green-400 transition">Copilot</h3>
+                        <p class="text-sm text-gray-400 mb-4">你的 AI 结对编程伙伴，加速开发流程。</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs px-2 py-1 rounded bg-green-900/30 text-green-300 border border-green-500/20">Coding</span>
+                            <span class="text-xs px-2 py-1 rounded bg-blue-900/30 text-blue-300 border border-blue-500/20">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dev Projects Section -->
+            <section id="dev-tools">
+                <div class="flex items-center mb-8">
+                    <div class="w-1 h-8 bg-neon-purple mr-4 shadow-[0_0_10px_#bc13fe]"></div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-white">Dev Laboratory <span class="text-sm text-gray-500 font-normal ml-2">// 个人开发</span></h2>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- Project Item 1 -->
+                    <div class="glass p-6 rounded-xl flex flex-col md:flex-row items-start md:items-center gap-6 border border-white/5 hover:border-white/20 transition group">
+                        <div class="w-full md:w-48 h-32 bg-gray-800 rounded-lg overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent"></div>
+                            <div class="absolute bottom-2 left-2 text-xs font-mono text-cyan-400">v2.0.1</div>
+                            <div class="w-full h-full flex items-center justify-center bg-gray-900 text-gray-600">
+                                <i class="fas fa-chart-line fa-2x group-hover:text-cyan-400 transition"></i>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start">
+                                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-neon-blue transition">Nexus Dashboard</h3>
+                                <a href="#" class="text-gray-500 hover:text-white transition"><i class="fab fa-github fa-lg"></i></a>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-4">基于 Vue3 + Vite 的高性能数据可视化仪表盘，集成了 ECharts 和 WebSocket 实时通讯。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-xs px-2 py-1 border border-gray-700 rounded text-gray-400">Vue.js</span>
+                                <span class="text-xs px-2 py-1 border border-gray-700 rounded text-gray-400">TypeScript</span>
+                                <span class="text-xs px-2 py-1 border border-gray-700 rounded text-gray-400">Tailwind</span>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-auto mt-4 md:mt-0">
+                            <a href="#" class="block text-center px-6 py-2 rounded-lg bg-cyan-600/20 text-cyan-400 border border-cyan-500/50 hover:bg-cyan-500 hover:text-white transition">
+                                查看演示
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project Item 2 -->
+                    <div class="glass p-6 rounded-xl flex flex-col md:flex-row items-start md:items-center gap-6 border border-white/5 hover:border-white/20 transition group">
+                        <div class="w-full md:w-48 h-32 bg-gray-800 rounded-lg overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent"></div>
+                            <div class="absolute bottom-2 left-2 text-xs font-mono text-purple-400">Beta</div>
+                            <div class="w-full h-full flex items-center justify-center bg-gray-900 text-gray-600">
+                                <i class="fas fa-cube fa-2x group-hover:text-purple-400 transition"></i>
+                            </div>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex justify-between items-start">
+                                <h3 class="text-xl font-bold text-white mb-2 group-hover:text-neon-purple transition">Cyber Notes</h3>
+                                <a href="#" class="text-gray-500 hover:text-white transition"><i class="fab fa-github fa-lg"></i></a>
+                            </div>
+                            <p class="text-gray-400 text-sm mb-4">专注于开发者体验的 Markdown 笔记应用，支持本地加密存储和 IPFS 同步。</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-xs px-2 py-1 border border-gray-700 rounded text-gray-400">Electron</span>
+                                <span class="text-xs px-2 py-1 border border-gray-700 rounded text-gray-400">React</span>
+                                <span class="text-xs px-2 py-1 border border-gray-700 rounded text-gray-400">IPFS</span>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-auto mt-4 md:mt-0">
+                            <a href="#" class="block text-center px-6 py-2 rounded-lg bg-purple-600/20 text-purple-400 border border-purple-500/50 hover:bg-purple-500 hover:text-white transition">
+                                查看演示
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <footer class="text-center text-gray-600 py-8 border-t border-white/5 mt-auto">
+                <p>System Online. All Systems Nominal.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Chatbot Floating Widget -->
+    <div id="chatbot-container" class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+        
+        <!-- Chat Window (Hidden by default) -->
+        <div id="chat-window" class="glass w-80 md:w-96 h-[500px] rounded-2xl mb-4 flex flex-col overflow-hidden transition-all duration-300 origin-bottom-right transform scale-0 opacity-0 border border-cyan-500/30 shadow-[0_0_30px_rgba(0,0,0,0.5)]">
+            
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-cyan-900/80 to-blue-900/80 p-4 flex justify-between items-center backdrop-blur">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-2 h-2 absolute top-0 right-0 bg-green-500 rounded-full animate-pulse shadow-[0_0_5px_#22c55e]"></div>
+                        <i class="fas fa-robot text-cyan-300 text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold text-sm tracking-wider">AI ASSISTANT</h4>
+                        <p class="text-cyan-200 text-xs">Connected</p>
+                    </div>
+                </div>
+                <button id="close-chat" class="text-cyan-300 hover:text-white transition"><i class="fas fa-times"></i></button>
+            </div>
+
+            <!-- Messages Area -->
+            <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-4 bg-black/20">
+                <!-- Bot Welcome -->
+                <div class="flex items-start gap-3">
+                    <div class="w-8 h-8 rounded bg-cyan-900/50 flex items-center justify-center flex-shrink-0 border border-cyan-500/30 text-cyan-400">
+                        <i class="fas fa-robot text-xs"></i>
+                    </div>
+                    <div class="bg-gray-800/80 p-3 rounded-lg rounded-tl-none text-sm text-gray-200 border border-white/5 shadow-lg">
+                        你好，访客。我是烬默渊的数字替身。已加载个人数据库。请问有什么可以帮你？
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="p-4 bg-gray-900/50 border-t border-white/5 backdrop-blur-sm">
+                <!-- Quick Actions -->
+                <div class="flex gap-2 mb-3 overflow-x-auto pb-1 no-scrollbar">
+                    <button class="quick-ask px-3 py-1 bg-cyan-900/30 border border-cyan-500/30 text-cyan-300 text-xs rounded hover:bg-cyan-500/20 transition whitespace-nowrap" data-question="你的技术栈是什么？">技术栈</button>
+                    <button class="quick-ask px-3 py-1 bg-purple-900/30 border border-purple-500/30 text-purple-300 text-xs rounded hover:bg-purple-500/20 transition whitespace-nowrap" data-question="有什么项目展示？">项目展示</button>
+                    <button class="quick-ask px-3 py-1 bg-blue-900/30 border border-blue-500/30 text-blue-300 text-xs rounded hover:bg-blue-500/20 transition whitespace-nowrap" data-question="如何联系你？">联系方式</button>
+                </div>
+                
+                <div class="relative">
+                    <input type="text" id="chat-input" placeholder="输入指令或问题..." class="w-full bg-black/40 border border-white/10 rounded-lg pl-4 pr-10 py-3 text-sm text-white focus:outline-none focus:border-cyan-500/50 focus:ring-1 focus:ring-cyan-500/50 transition placeholder-gray-600">
+                    <button id="chat-send-btn" class="absolute right-2 top-1/2 -translate-y-1/2 text-cyan-500 hover:text-white transition p-2">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Trigger Button -->
+        <button id="chat-trigger" class="w-14 h-14 rounded-full bg-gradient-to-br from-cyan-600 to-blue-700 text-white shadow-[0_0_20px_rgba(6,182,212,0.6)] hover:shadow-[0_0_30px_rgba(6,182,212,0.8)] flex items-center justify-center text-2xl transition transform hover:scale-110 border border-white/20 animate-bounce-slow z-50">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
